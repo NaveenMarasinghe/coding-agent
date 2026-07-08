@@ -1,0 +1,6 @@
+google-adk
+python-dotenv
+mcp
+pytrends
+pandas
+requests
